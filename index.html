@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Student profile of Paula Glennis Assel, including her aspirations, global engagement, school clubs and leadership experience at Wesley Girls’ High School.">
+  <meta name="keywords" content="Paula Glennis Assel, Wesley Girls’ High School, African Union Summit, Ghana International Model United Nations, GIMUN, diplomacy, international affairs, leadership">
+  <meta name="author" content="Paula Glennis Assel">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#080808">
+  <title>Paula Glennis Assel | Student Profile</title>
+  <style>
+    :root {
+      --black: #080808;
+      --deep: #111111;
+      --panel: #171717;
+      --white: #f7f7f5;
+      --soft: #d5d5d0;
+      --muted: #a5a5a0;
+      --line: #353535;
+      --accent: #c9c9c2;
+      --max: 1080px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--black);
+      color: var(--white);
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      line-height: 1.7;
+    }
+    a { color: inherit; }
+    .topbar {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(8,8,8,.94);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(12px);
+    }
+    .nav {
+      max-width: var(--max); margin: auto; padding: 15px 26px;
+      display: flex; align-items: center; justify-content: space-between; gap: 20px;
+    }
+    .brand {
+      font-size: 12px; font-weight: 800; letter-spacing: .16em;
+      text-transform: uppercase; white-space: nowrap;
+    }
+    .navlinks { display: flex; flex-wrap: wrap; gap: 18px; }
+    .navlinks a {
+      text-decoration: none; color: var(--muted); font-size: 12px;
+      letter-spacing: .04em;
+    }
+    .navlinks a:hover { color: var(--white); }
+    .hero {
+      min-height: 570px; display: flex; align-items: center;
+      border-bottom: 1px solid var(--line);
+      background:
+        radial-gradient(ellipse at 80% 25%, rgba(255,255,255,.08), transparent 36%),
+        linear-gradient(135deg, #090909 0%, #151515 58%, #090909 100%);
+    }
+    .wrap { width: min(var(--max), calc(100% - 52px)); margin: auto; }
+    .hero-inner { padding: 95px 0 100px; }
+    .kicker {
+      color: var(--muted); text-transform: uppercase; letter-spacing: .22em;
+      font-size: 11px; font-weight: 700;
+    }
+    h1 {
+      margin: 22px 0 18px; max-width: 850px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400; font-size: clamp(48px, 8vw, 92px);
+      letter-spacing: -.045em; line-height: .98;
+    }
+    .hero-rule { width: 72px; height: 2px; background: var(--white); margin: 30px 0; }
+    .intro {
+      max-width: 700px; color: var(--soft);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(18px, 2.4vw, 23px); line-height: 1.55;
+    }
+    .hero-note {
+      margin-top: 35px; color: var(--muted); font-size: 11px;
+      text-transform: uppercase; letter-spacing: .13em;
+    }
+    main { padding: 64px 0 80px; }
+    section { padding: 42px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 75px; }
+    .section-head {
+      display: grid; grid-template-columns: 90px 1fr; gap: 20px; align-items: baseline;
+      margin-bottom: 25px;
+    }
+    .number { color: var(--muted); font: 12px Arial,sans-serif; letter-spacing: .12em; }
+    h2 {
+      margin: 0; font: 400 clamp(27px, 4vw, 38px) Georgia, "Times New Roman", serif;
+      letter-spacing: -.02em;
+    }
+    h3 { margin: 0 0 10px; font-size: 17px; font-weight: 650; letter-spacing: -.01em; }
+    p { margin: 0 0 13px; color: var(--soft); }
+    .content { max-width: 820px; margin-left: 110px; }
+    .facts {
+      display: grid; grid-template-columns: repeat(2, minmax(0,1fr));
+      gap: 0 35px; max-width: 820px; margin-left: 110px;
+    }
+    .fact { padding: 13px 0; border-bottom: 1px solid #292929; }
+    .fact-label {
+      display: block; color: var(--muted); font-size: 10px;
+      letter-spacing: .13em; text-transform: uppercase; margin-bottom: 4px;
+    }
+    .fact-value { color: var(--white); font-size: 15px; }
+    .entry { padding: 0 0 25px; margin-bottom: 25px; border-bottom: 1px solid #292929; }
+    .entry:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+    .entry-label {
+      color: var(--muted); font-size: 10px; text-transform: uppercase;
+      letter-spacing: .14em; margin-bottom: 7px;
+    }
+    .simple-list { list-style: none; padding: 0; margin: 0; }
+    .simple-list li {
+      padding: 12px 0; border-bottom: 1px solid #292929; color: var(--soft);
+    }
+    .simple-list li:last-child { border-bottom: 0; }
+    .leadership-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-left: 110px; }
+    .leadership-card {
+      background: var(--panel); border: 1px solid var(--line);
+      padding: 25px; border-radius: 3px;
+    }
+    .leadership-card .index {
+      color: var(--muted); font-size: 10px; letter-spacing: .14em;
+      margin-bottom: 14px;
+    }
+    .leadership-card h3 { font: 400 21px/1.3 Georgia, "Times New Roman", serif; margin-bottom: 13px; }
+    .leadership-card p { font-size: 14px; line-height: 1.75; margin: 0; }
+    .aspiration {
+      border-left: 2px solid var(--white); padding: 4px 0 4px 24px;
+      font: 400 clamp(20px, 2.6vw, 26px)/1.55 Georgia, "Times New Roman", serif;
+      color: var(--white);
+    }
+    .footer {
+      padding: 30px 0 45px; display: flex; justify-content: space-between;
+      gap: 20px; color: var(--muted); font-size: 11px; letter-spacing: .06em;
+    }
+    @media (max-width: 720px) {
+      .nav { align-items: flex-start; flex-direction: column; }
+      .navlinks { gap: 12px; }
+      .hero { min-height: 500px; }
+      .wrap { width: min(100% - 36px, var(--max)); }
+      .section-head { grid-template-columns: 42px 1fr; gap: 12px; }
+      .content, .facts, .leadership-grid { margin-left: 54px; }
+      .leadership-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 460px) {
+      .facts { grid-template-columns: 1fr; }
+      .content, .facts, .leadership-grid { margin-left: 0; }
+      .section-head { grid-template-columns: 1fr; gap: 5px; }
+      .footer { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <nav class="nav" aria-label="Main navigation">
+      <div class="brand">Paula Glennis Assel</div>
+      <div class="navlinks">
+        <a href="#about">Profile</a>
+        <a href="#aspirations">Aspirations</a>
+        <a href="#engagement">Global Engagement</a>
+        <a href="#leadership">Leadership</a>
+        <a href="#activities">Activities</a>
+      </div>
+    </nav>
+  </div>
+
+  <header class="hero">
+    <div class="wrap hero-inner">
+      <div class="kicker">Student Profile &nbsp; / &nbsp; Leadership &nbsp; / &nbsp; Global Affairs</div>
+      <h1>Paula Glennis<br>Assel</h1>
+      <div class="hero-rule"></div>
+      <p class="intro">An aspiring voice in international affairs, diplomacy and policymaking, committed to contributing to global peace, international cooperation and policies that address social and political challenges.</p>
+      <div class="hero-note">Wesley Girls’ High School &nbsp; · &nbsp; 2023—2026</div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="about">
+      <div class="section-head">
+        <div class="number">01 / PROFILE</div>
+        <h2>Student Information</h2>
+      </div>
+      <div class="facts">
+        <div class="fact"><span class="fact-label">Full name</span><span class="fact-value">Paula Glennis Assel</span></div>
+        <div class="fact"><span class="fact-label">School</span><span class="fact-value">Wesley Girls’ High School</span></div>
+        <div class="fact"><span class="fact-label">Year of entry</span><span class="fact-value">2023</span></div>
+        <div class="fact"><span class="fact-label">Year of completion</span><span class="fact-value">2026</span></div>
+        <div class="fact"><span class="fact-label">House</span><span class="fact-value">Abban House</span></div>
+        <div class="fact"><span class="fact-label">Class</span><span class="fact-value">Arts 6 (2025/2026)</span></div>
+      </div>
+    </section>
+
+    <section id="aspirations">
+      <div class="section-head">
+        <div class="number">02 / PURPOSE</div>
+        <h2>Aspirations</h2>
+      </div>
+      <div class="content">
+        <p class="aspiration">I aspire to become an influential voice in international affairs, diplomacy and policymaking. I hope to contribute meaningfully to global peace, international cooperation and the development of policies that address social and political challenges.</p>
+      </div>
+    </section>
+
+    <section id="engagement">
+      <div class="section-head">
+        <div class="number">03 / EXPERIENCE</div>
+        <h2>Societies & External Programmes</h2>
+      </div>
+      <div class="content">
+        <article class="entry">
+          <div class="entry-label">Continental engagement</div>
+          <h3>African Union Summit</h3>
+          <p>Participated in discussions centred on African unity, international cooperation, diplomacy and continental development, engaging with issues affecting African nations.</p>
+        </article>
+        <article class="entry">
+          <div class="entry-label">Model United Nations</div>
+          <h3>Ghana International Model United Nations (GIMUN)</h3>
+          <p>Participated as a delegate of Botswana in the SOCHUM (Social, Humanitarian and Cultural) Committee. Engaged in debates on hate speech and misinformation, contributed to diplomatic discussions and collaborated with other delegates in drafting a resolution that was successfully adopted.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="leadership">
+      <div class="section-head">
+        <div class="number">04 / LEADERSHIP</div>
+        <h2>Leadership Positions</h2>
+      </div>
+      <div class="leadership-grid">
+        <article class="leadership-card">
+          <div class="index">POSITION 01</div>
+          <h3>Values Learning Community Leader – Class</h3>
+          <p>As Values Learning Community Leader, I took an active role in promoting the values and principles expected of students within my class. I encouraged my classmates to demonstrate respect, responsibility, discipline, and consideration for others. I sought to lead by example and contribute to a positive and supportive classroom environment. Through this position, I developed a greater appreciation for the importance of personal integrity and collective responsibility. The experience strengthened my confidence in guiding and positively influencing my peers.</p>
+        </article>
+        <article class="leadership-card">
+          <div class="index">POSITION 02</div>
+          <h3>Assistant Entertainment Representative – Abban House</h3>
+          <p>As Assistant Entertainment Representative, I supported the organisation and coordination of entertainment activities within Abban House. I contributed to initiatives aimed at encouraging student participation and creating an engaging atmosphere during house events. I worked alongside other representatives to support the planning and execution of activities. I also helped foster enthusiasm and a sense of community among house members. This experience strengthened my teamwork, communication, and organisational abilities.</p>
+        </article>
+        <article class="leadership-card">
+          <div class="index">POSITION 03</div>
+          <h3>Vice President – Drama Club</h3>
+          <p>As Vice President of the Drama Club, I supported the club's leadership in coordinating activities and engaging members in creative initiatives. I encouraged collaboration, participation, and the exploration of individual talents through dramatic expression. I worked with fellow executives to support rehearsals, performances, and other club activities. I also contributed to creating an environment where members felt encouraged to express their creativity and ideas. This position strengthened my leadership, interpersonal, and collaborative skills.</p>
+        </article>
+        <article class="leadership-card">
+          <div class="index">POSITION 04</div>
+          <h3>Public Relations Officer (PRO) – Wesley Girls’ High School Minecraft Education Team</h3>
+          <p>As Public Relations Officer, I contributed to communicating and promoting the activities and initiatives of the Wesley Girls' High School Minecraft Education Team. I helped create awareness of the team's work and its educational and creative opportunities. I supported communication between the team and the wider school community while helping maintain its public image. I also contributed to encouraging student interest and engagement with the team's activities. This experience developed my communication, creativity, and public engagement skills.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="activities">
+      <div class="section-head">
+        <div class="number">05 / ACTIVITIES</div>
+        <h2>School Clubs</h2>
+      </div>
+      <div class="content">
+        <ul class="simple-list">
+          <li>Drama Club</li>
+          <li>Minecraft Education Club</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="honours">
+      <div class="section-head">
+        <div class="number">06 / RECOGNITION</div>
+        <h2>Awards & Honours</h2>
+      </div>
+      <div class="content">
+        <p>No formal awards received.</p>
+      </div>
+    </section>
+
+    <div class="footer">
+      <span>PAULA GLENNIS ASSEL</span>
+      <span>STUDENT PROFILE · WESLEY GIRLS’ HIGH SCHOOL</span>
+    </div>
+  </main>
+</body>
+</html>
